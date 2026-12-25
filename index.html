@@ -1,0 +1,102 @@
+
+<section class="video-gallery">
+  <h2>Our Video Gallery</h2>
+
+  <div class="video-grid">
+    <div class="video">
+      <iframe src="https://www.youtube-nocookie.com/embed/Wueg_c0mRXc"
+        title="Video 1" loading="lazy" allowfullscreen></iframe>
+    </div>
+
+    <div class="video">
+      <iframe src="https://www.youtube-nocookie.com/embed/uJicI_1DGzY"
+        title="Video 2" loading="lazy" allowfullscreen></iframe>
+    </div>
+
+    <div class="video">
+      <iframe src="https://www.youtube-nocookie.com/embed/PtEJYGnqUD8"
+        title="Video 3" loading="lazy" allowfullscreen></iframe>
+    </div>
+
+    <div class="video">
+      <iframe src="https://www.youtube-nocookie.com/embed/t8PaDo0rNBw"
+        title="Video 4" loading="lazy" allowfullscreen></iframe>
+    </div>
+
+    <div class="video">
+      <iframe src="https://www.youtube-nocookie.com/embed/AccyHQyu0ZM"
+        title="Video 5" loading="lazy" allowfullscreen></iframe>
+    </div>
+
+    <div class="video">
+      <iframe src="https://www.youtube-nocookie.com/embed/lUVrXu6tPI4"
+        title="Video 6" loading="lazy" allowfullscreen></iframe>
+    </div>
+
+    <div class="video">
+      <iframe src="https://www.youtube-nocookie.com/embed/SCLzb_kAgT0"
+        title="Video 7" loading="lazy" allowfullscreen></iframe>
+    </div>
+
+    <div class="video">
+      <iframe src="https://www.youtube-nocookie.com/embed/3zVSVespfeY"
+        title="Video 8" loading="lazy" allowfullscreen></iframe>
+    </div>
+
+    <div class="video short">
+      <iframe src="https://www.youtube-nocookie.com/embed/mYoZy8MH378"
+        title="YouTube Short 1" loading="lazy" allowfullscreen></iframe>
+    </div>
+
+    <div class="video short">
+      <iframe src="https://www.youtube-nocookie.com/embed/OyzYI9RAeQU"
+        title="YouTube Short 2" loading="lazy" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<style>
+.video-gallery {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 16px;
+  font-family: Arial, sans-serif;
+}
+
+.video-gallery h2 {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #111;
+}
+
+.video iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.video.short {
+  aspect-ratio: 9 / 16;
+  max-width: 280px;
+  justify-self: center;
+}
+
+@media (max-width: 600px) {
+  .video-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
